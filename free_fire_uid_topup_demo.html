@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d1d">
+<title>ফ্রি ফায়ার UID Top-Up</title>
+<style>
+:root{--bg:#090d1d;--panel:#151b30;--panel2:#1c2440;--blue:#2563eb;--cyan:#60a5fa;--text:#f7f8ff;--muted:#a8b2cc;--line:#2b3554;--green:#22c55e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% 0,#1b2450 0,transparent 34%),var(--bg);color:var(--text);font:15px Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#080b17ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:900;font-size:19px;letter-spacing:.4px}.logo span{color:#60a5fa}
+nav{display:flex;gap:18px;align-items:center}nav a{color:#dbe4ff;text-decoration:none;font-size:13px}
+.btn{border:0;border-radius:10px;background:var(--blue);color:white;font-weight:700;padding:12px 17px;cursor:pointer}
+.btn.secondary{background:#273252;border:1px solid #3b4b76}.btn:active{transform:scale(.98)}
+.wrap{max-width:1100px;margin:26px auto;padding:0 20px}
+.hero{padding:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(110deg,#17234b,#10162a 65%,#20234c);overflow:hidden}
+.crumb{font-size:12px;color:var(--muted);margin-bottom:18px}.hero h1{font-size:clamp(27px,5vw,42px);margin:0 0 8px}.hero p{color:#c3cce2;margin:0;line-height:1.6}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.pill{font-size:12px;background:#ffffff12;border:1px solid #ffffff20;padding:7px 10px;border-radius:30px}
+.layout{display:grid;grid-template-columns:1.55fr .9fr;gap:18px;margin-top:20px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:19px;margin-bottom:17px}
+h2{font-size:18px;margin:0 0 15px}.muted{color:var(--muted);font-size:13px;line-height:1.5}
+label{display:block;font-size:13px;color:#dce4fa;margin:13px 0 7px}
+input,select{width:100%;padding:13px 12px;border:1px solid #354263;border-radius:9px;background:#0e1428;color:white;outline:none;font-size:14px}
+input:focus,select:focus{border-color:#60a5fa}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.product{background:var(--panel2);border:1px solid #303b5d;border-radius:11px;padding:13px;text-align:left;color:white;cursor:pointer;min-height:75px}
+.product strong{display:block;font-size:15px}.product small{display:block;color:#aab8d8;margin-top:7px}.product.active{border:2px solid #3b82f6;background:#202e56}
+.payment{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pay{border:1px solid #3b4564;background:#111a31;color:white;padding:13px;border-radius:10px;font-weight:700;cursor:pointer}.pay.active{border:2px solid #60a5fa}
+.summary{background:#10172b;border:1px solid var(--line);border-radius:12px;padding:15px;margin:15px 0}.sumrow{display:flex;justify-content:space-between;margin:9px 0;color:#c7d0e7}.sumrow.total{font-size:20px;color:white;font-weight:800;border-top:1px solid var(--line);padding-top:12px}
+.notice{background:#302719;border:1px solid #72552a;color:#ffdc9b;padding:11px;border-radius:9px;font-size:12px;line-height:1.5;margin:12px 0}
+.wallet{font-size:27px;font-weight:800;margin:5px 0}.wallet small{font-size:12px;color:var(--muted);font-weight:400}
+.full{width:100%}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tab{border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:#cbd5f0;background:#10172b;cursor:pointer}.tab.active{background:#23345e;border-color:#4e78d7;color:white}
+footer{text-align:center;color:#7f8aa8;font-size:12px;padding:28px 15px}
+.modalback{display:none;position:fixed;inset:0;background:#000a;z-index:10;align-items:center;justify-content:center;padding:18px}.modal{width:min(440px,100%);background:#151b30;border:1px solid #39466a;border-radius:16px;padding:20px}.modal h2{margin-bottom:7px}.close{float:right;background:none;color:white;border:0;font-size:22px;cursor:pointer}
+@media(max-width:760px){nav{display:none}.layout{grid-template-columns:1fr}.wrap{padding:0 13px;margin:17px auto}.hero{padding:20px}.panel{padding:15px}.products{gap:8px}.product{padding:11px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">🔥 FREE FIRE <span>UID TOP-UP</span></div><nav><a href="#topup">গেম টপ-আপ</a><a href="#wallet">টাকা যোগ করুন</a><a href="#orders">আমার অর্ডার</a><a href="#admin">অ্যাডমিন</a></nav><button class="btn secondary" onclick="showWallet()">আমার ওয়ালেট</button></div></header>
+<main class="wrap">
+<section class="hero"><div class="crumb">হোম &nbsp;›&nbsp; গেম টপ-আপ &nbsp;›&nbsp; ফ্রি ফায়ার</div><h1>ফ্রি ফায়ার ডায়মন্ড টপ-আপ</h1><p>আপনার ডায়মন্ড প্যাকেজ বেছে নিন, প্লেয়ার ইউআইডি লিখুন এবং অর্ডার জমা দিন। পেমেন্ট যাচাইয়ের পর অর্ডার নিশ্চিত করা হবে।</p><div class="pills"><span class="pill">🔒 নিরাপদ অর্ডার যাচাই</span><span class="pill">💳 বাংলাদেশি টাকায় পেমেন্ট</span><span class="pill">🛟 অর্ডার সহায়তা</span></div></section>
+<div class="layout">
+<div>
+<section class="panel" id="topup"><h2>১. প্লেয়ারের তথ্য দিন</h2><label>ফ্রি ফায়ার প্লেয়ার ইউআইডি</label><input id="uid" inputmode="numeric" placeholder="আপনার ফ্রি ফায়ার ইউআইডি লিখুন"><p class="muted">অর্ডার জমা দেওয়ার আগে ইউআইডি ভালোভাবে মিলিয়ে নিন।</p></section>
+<section class="panel"><h2>২. প্যাকেজ নির্বাচন করুন</h2><div class="products" id="products">
+<button class="product active" data-name="১০০ ডায়মন্ড" data-price="80"><strong>💎 ১০০ ডায়মন্ড</strong><small>80 BDT</small></button>
+<button class="product" data-name="২১০ ডায়মন্ড" data-price="160"><strong>💎 ২১০ ডায়মন্ড</strong><small>160 BDT</small></button>
+<button class="product" data-name="৫২০ ডায়মন্ড" data-price="400"><strong>💎 ৫২০ ডায়মন্ড</strong><small>400 BDT</small></button>
+<button class="product" data-name="১০৮০ ডায়মন্ড" data-price="800"><strong>💎 ১০৮০ ডায়মন্ড</strong><small>800 BDT</small></button>
+<button class="product" data-name="সাপ্তাহিক মেম্বারশিপ" data-price="150"><strong>🎟 সাপ্তাহিক মেম্বারশিপ</strong><small>150 BDT</small></button>
+<button class="product" data-name="মাসিক মেম্বারশিপ" data-price="700"><strong>🎟 মাসিক মেম্বারশিপ</strong><small>700 BDT</small></button>
+</div><div class="summary"><div class="sumrow"><span>নির্বাচিত প্যাকেজ</span><b id="sumপ্যাকেজ">১০০ ডায়মন্ড</b></div><div class="sumrow total"><span>মোট</span><span id="sumPrice">৳80</span></div></div><button class="btn full" onclick="placeTopup()">পেমেন্টে এগিয়ে যান</button></section>
+<section class="panel" id="wallet"><h2>আমার ওয়ালেট · টাকা যোগ করুন</h2><div class="wallet">BDT 0.00 <small>বর্তমান ব্যালেন্স · ডেমো</small></div><label>টাকার পরিমাণ (বিটিডি)</label><input id="depositAmount" type="number" min="10" placeholder="টাকার পরিমাণ লিখুন, যেমন ৫০০"><p class="muted">পেমেন্ট পদ্ধতি বেছে নিন। যাচাইয়ের পর ওয়ালেটে টাকা যোগ হবে।</p><div class="payment"><button class="pay active" data-pay="bKash">bKash</button><button class="pay" data-pay="Nagad">Nagad</button></div><button class="btn full" style="margin-top:13px" onclick="addMoney()">Continue to টাকা যোগ করুন</button></section>
+</div>
+<aside>
+<section class="panel"><h2>টপ-আপের বিবরণ</h2><div class="muted">প্যাকেজ</div><p id="sideপ্যাকেজ"><b>১০০ ডায়মন্ড</b></p><div class="muted">পরিমাণ</div><div class="tabs"><button class="tab" onclick="changeQty(-1)">−</button><button class="tab active" id="qty">1</button><button class="tab" onclick="changeQty(1)">+</button></div><div class="sumrow total"><span>মোট</span><span id="sideমোট">৳80</span></div><div class="notice">⚠️ আপনার প্লেয়ার ইউআইডি সঠিক কি না নিশ্চিত করুন। পেমেন্ট যাচাই ও সরবরাহকারীর প্রাপ্যতার ওপর অর্ডার নির্ভর করবে।</div><button class="btn full" onclick="placeTopup()">এখনই কিনুন</button></section>
+<section class="panel" id="orders"><h2>আমার অর্ডার</h2><p class="muted">ওয়েবসাইটের অর্ডার ডেটাবেস চালু হলে আপনার অর্ডার এখানে দেখা যাবে।</p><button class="btn secondary full" onclick="alert('সার্ভার চালু হলে অর্ডারের ইতিহাস দেখা যাবে।')">অর্ডারের ইতিহাস দেখুন</button></section>
+</aside>
+</div>
+</main>
+<section class="wrap panel" id="admin">
+<h2>অ্যাডমিন প্যানেল (ডেমো)</h2>
+<p class="muted">এখানে এই ব্রাউজারে জমা দেওয়া পরীক্ষামূলক অর্ডার দেখা যাবে। এটি নিরাপদ সার্ভার-ভিত্তিক অ্যাডমিন প্যানেল নয়; বাস্তব গ্রাহকের অর্ডার বা পেমেন্ট পরিচালনার জন্য ব্যাকএন্ড লাগবে।</p>
+<div class="sumrow"><span>ডেমো অর্ডার</span><b id="adminCount">0</b></div>
+<div id="adminOrders" class="muted">এখনো কোনো ডেমো অর্ডার জমা হয়নি।</div>
+<button class="btn secondary" style="margin-top:12px" onclick="clearDemoOrders()">ডেমো অর্ডার মুছুন</button>
+</section>
+<footer>ফ্রি ফায়ার ইউআইডি টপ-আপ · ডেমো ওয়েবসাইট · গ্যারেনার সঙ্গে অনুমোদিত সম্পর্ক নেই</footer>
+<div class="modalback" id="modal"><div class="modal"><button class="close" onclick="closeModal()">×</button><h2 id="modalTitle">পেমেন্টের বিবরণ</h2><p class="muted" id="modalText">Demo form</p><label>পেমেন্ট পদ্ধতি</label><input id="modalMethod" readonly><label>এই নম্বরে টাকা পাঠান</label><input id="paymentNumber" value="01407513114" readonly><label>টাকার পরিমাণ (বিটিডি)</label><input id="modalAmount" readonly><label>ট্রানজেকশন আইডি (TrxID)</label><input id="trx" placeholder="আপনার ট্রানজেকশন আইডি লিখুন"><div id="modalUidWrap"><label>ফ্রি ফায়ার UID</label><input id="modalUid" readonly></div><div class="notice">এটি শুধু ডেমো: এখানে আসল টাকা নেওয়া হয় না এবং ডায়মন্ড বা ওয়ালেট ব্যালেন্স যোগ হয় না। আসল ওয়েবসাইট চালু করতে যাচাইকৃত পেমেন্ট সংযোগ ও নিরাপদ অ্যাডমিন ব্যবস্থা লাগবে।</div><button class="btn full" onclick="submitDemo()">যাচাইয়ের জন্য জমা দিন (ডেমো)</button></div></div>
+<script>
+let selected={name:'১০০ ডায়মন্ড',price:80},qty=1,payment='bKash',mode='topup';
+document.querySelectorAll('.product').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.product').forEach(x=>x.classList.remove('active'));b.classList.add('active');selected={name:b.dataset.name,price:Number(b.dataset.price)};render()}));
+document.querySelectorAll('.pay').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.pay').forEach(x=>x.classList.remove('active'));b.classList.add('active');payment=b.dataset.pay}));
+function render(){document.getElementById('sumপ্যাকেজ').textContent=selected.name;document.getElementById('sumPrice').textContent='BDT '+(selected.price*qty);document.getElementById('sideপ্যাকেজ').innerHTML='<b>'+selected.name+'</b>';document.getElementById('sideমোট').textContent='BDT '+(selected.price*qty);document.getElementById('qty').textContent=qty}
+function changeQty(n){qty=Math.max(1,Math.min(10,qty+n));render()}
+function placeTopup(){let uid=document.getElementById('uid').value.trim();if(!/^[0-9]{5,20}$/.test(uid)){alert('সঠিক ফ্রি ফায়ার ইউআইডি লিখুন (৫–২০টি সংখ্যা)।');return}mode='topup';openModal('Top-Up Payment','Complete payment using the selected method, then enter the transaction ID.','BDT '+selected.price*qty,uid)}
+function addMoney(){let a=Number(document.getElementById('depositAmount').value);if(!Number.isFinite(a)||a<10){alert('কমপক্ষে ১০ বিটিডি লিখুন।');return}mode='deposit';openModal('টাকা যোগ করুন Payment','টাকা পাঠানোর পর যাচাইয়ের জন্য ট্রানজেকশন আইডি লিখুন।','BDT '+a,'')}
+function openModal(title,desc,amount,uid){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=desc;document.getElementById('modalMethod').value=payment;document.getElementById('paymentNumber').value='01407513114';document.getElementById('modalAmount').value=amount;document.getElementById('modalUid').value=uid;document.getElementById('modalUidWrap').style.display=mode==='topup'?'block':'none';document.getElementById('trx').value='';document.getElementById('modal').style.display='flex'}
+function closeModal(){document.getElementById('modal').style.display='none'}
+function submitDemo(){
+ let t=document.getElementById('trx').value.trim();
+ if(t.length<5){alert('আপনার ট্রানজেকশন আইডি লিখুন।');return}
+ let orders=[];
+ try{orders=JSON.parse(localStorage.getItem('ff_demo_orders')||'[]')}catch(e){}
+ const order={id:'DEMO-'+Date.now(),type:mode==='topup'?'ডায়মন্ড অর্ডার':'ওয়ালেটে টাকা যোগ',product:mode==='topup'?selected.name:'ওয়ালেট জমা',uid:document.getElementById('modalUid').value,amount:document.getElementById('modalAmount').value,method:payment,trx:t,status:'যাচাই বাকি'};
+ orders.unshift(order);
+ localStorage.setItem('ff_demo_orders',JSON.stringify(orders));
+ alert('ডেমো অর্ডার এই ব্রাউজারে যোগ হয়েছে। এটি আসল পেমেন্ট যাচাই বা ডায়মন্ড পাঠানো নয়।');
+ closeModal();renderAdmin();
+}
+function renderAdmin(){
+ let orders=[];try{orders=JSON.parse(localStorage.getItem('ff_demo_orders')||'[]')}catch(e){}
+ document.getElementById('adminCount').textContent=orders.length;
+ document.getElementById('adminOrders').innerHTML=orders.length?orders.map(o=>`<div class="summary"><b>${o.id}</b><div>${o.type} · ${o.product}</div><div>UID: ${o.uid||'প্রযোজ্য নয়'} · ${o.amount}</div><div>পেমেন্ট: ${o.method} · TrxID: ${o.trx}</div><div>অবস্থা: <b>${o.status}</b></div></div>`).join(''):'এখনো কোনো ডেমো অর্ডার জমা হয়নি।';
+}
+function clearDemoOrders(){localStorage.removeItem('ff_demo_orders');renderAdmin()}
+renderAdmin();
+function showWallet(){document.getElementById('wallet').scrollIntoView({behavior:'smooth'})}
+</script>
+</body></html>
